@@ -2,5 +2,5 @@
 My GitHub profile
 ## Hi 👋 I'm Sharanya
 
-🎓 AI & Machine Learning undergraduate
-📫 LinkedIn: https://linkedin.com/in/sharanyakulal
+🎓 AI & Machine Learning Undergraduate
+📫 LinkedIn: www.linkedin.com/in/sharanyakulal
