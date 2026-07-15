@@ -1,5 +1,5 @@
 # sharanyakulal17
-My HitHub profile
+My GitHub profile
 ## Hi 👋 I'm Sharanya
 
 🎓 AI & Machine Learning undergraduate
